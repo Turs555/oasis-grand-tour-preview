@@ -1,4 +1,4 @@
-const CACHE_NAME = 'oasis-index-B54AplIu';
+const CACHE_NAME = 'oasis-index-OsMD3Aqh';
 self.addEventListener('install', () => {
   self.skipWaiting();
 });
